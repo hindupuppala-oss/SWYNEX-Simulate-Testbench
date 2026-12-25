@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,sim-screenshot.jpg line V1_normal
+T02,Missing input (empty input_b),rejected,rejected,PASS,sim-screenshot.jpg line V2_missing_input
+T03,Constraint violation (reset=z),x,x,PASS,sim-screenshot.jpg line V3_undriven_reset
